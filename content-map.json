@@ -1,0 +1,3158 @@
+{
+ "generated_from": "https://myclasscourse.in/sitemap.xml",
+ "base_url": "https://myclasscourse.in",
+ "mediums": [
+  {
+   "slug": "assamese-medium",
+   "name": "Assamese Medium",
+   "available": true,
+   "classes": [
+    {
+     "class": 1,
+     "subjects": [
+      {
+       "slug": "assamese",
+       "name": "Assamese",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+       ]
+      },
+      {
+       "slug": "english",
+       "name": "English",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        165,
+        166,
+        167,
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210,
+        211,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        219,
+        220,
+        221,
+        222,
+        223,
+        224,
+        225,
+        226,
+        227,
+        228,
+        229,
+        230,
+        231,
+        232,
+        233,
+        234,
+        235,
+        236,
+        237,
+        238,
+        239,
+        240,
+        241,
+        242,
+        243,
+        244,
+        245,
+        246,
+        247,
+        248,
+        249,
+        250,
+        251,
+        252,
+        253,
+        254,
+        255,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        262,
+        263,
+        264,
+        265,
+        266,
+        267,
+        268,
+        269,
+        270,
+        271,
+        272,
+        273,
+        274,
+        275,
+        276,
+        277,
+        278,
+        279,
+        280,
+        281,
+        282,
+        283,
+        284,
+        285,
+        286,
+        287,
+        288,
+        289,
+        290,
+        291,
+        292,
+        293,
+        294,
+        295,
+        296,
+        297,
+        298,
+        299,
+        300,
+        301,
+        302,
+        303,
+        304,
+        305,
+        306,
+        307,
+        308,
+        309,
+        310,
+        311,
+        312,
+        313,
+        314,
+        315,
+        316,
+        317,
+        318,
+        319,
+        320,
+        321,
+        322,
+        323,
+        324,
+        325,
+        326,
+        327,
+        328,
+        329,
+        330,
+        331,
+        332,
+        333,
+        334,
+        335,
+        336,
+        337,
+        338,
+        339,
+        340,
+        341,
+        342,
+        343,
+        344,
+        345,
+        346,
+        347,
+        348,
+        349,
+        350,
+        351,
+        352,
+        353,
+        354,
+        355,
+        356,
+        357,
+        358,
+        359,
+        360,
+        361,
+        362,
+        363
+       ]
+      },
+      {
+       "slug": "mathematics",
+       "name": "Mathematics",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+       ]
+      }
+     ]
+    },
+    {
+     "class": 2,
+     "subjects": [
+      {
+       "slug": "assamese",
+       "name": "Assamese",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+       ]
+      },
+      {
+       "slug": "english",
+       "name": "English",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+       ]
+      },
+      {
+       "slug": "mathematics",
+       "name": "Mathematics",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+       ]
+      }
+     ]
+    },
+    {
+     "class": 3,
+     "subjects": [
+      {
+       "slug": "assamese",
+       "name": "Assamese",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+       ]
+      },
+      {
+       "slug": "english",
+       "name": "English",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+       ]
+      },
+      {
+       "slug": "environmental-studies",
+       "name": "Environmental Studies",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+       ]
+      },
+      {
+       "slug": "mathematics",
+       "name": "Mathematics",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+       ]
+      }
+     ]
+    },
+    {
+     "class": 4,
+     "subjects": [
+      {
+       "slug": "assamese",
+       "name": "Assamese",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+       ]
+      },
+      {
+       "slug": "english",
+       "name": "English",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+       ]
+      },
+      {
+       "slug": "environmental-studies",
+       "name": "Environmental Studies",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+       ]
+      },
+      {
+       "slug": "mathematics",
+       "name": "Mathematics",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+       ]
+      }
+     ]
+    },
+    {
+     "class": 5,
+     "subjects": [
+      {
+       "slug": "assamese",
+       "name": "Assamese",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+       ]
+      },
+      {
+       "slug": "english",
+       "name": "English",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ]
+      },
+      {
+       "slug": "environmental-studies",
+       "name": "Environmental Studies",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+       ]
+      },
+      {
+       "slug": "mathematics",
+       "name": "Mathematics",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+       ]
+      }
+     ]
+    },
+    {
+     "class": 6,
+     "subjects": [
+      {
+       "slug": "assam-geography",
+       "name": "Assam Geography",
+       "chapters": [
+        1,
+        2,
+        3
+       ]
+      },
+      {
+       "slug": "assamese",
+       "name": "Assamese",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+       ]
+      },
+      {
+       "slug": "charitra-path",
+       "name": "Charitra Path",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+       ]
+      },
+      {
+       "slug": "english",
+       "name": "English",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ]
+      },
+      {
+       "slug": "general-mathematics",
+       "name": "General Mathematics",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      },
+      {
+       "slug": "general-science",
+       "name": "General Science",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+       ]
+      },
+      {
+       "slug": "hindi",
+       "name": "Hindi",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+       ]
+      },
+      {
+       "slug": "history-of-assam",
+       "name": "History of Assam",
+       "chapters": [
+        1,
+        2,
+        3
+       ]
+      },
+      {
+       "slug": "social-science",
+       "name": "Social Science",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+       ]
+      }
+     ]
+    },
+    {
+     "class": 7,
+     "subjects": [
+      {
+       "slug": "assam-geography",
+       "name": "Assam Geography",
+       "chapters": [
+        1,
+        2,
+        3
+       ]
+      },
+      {
+       "slug": "assamese",
+       "name": "Assamese",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+       ]
+      },
+      {
+       "slug": "charitra-path",
+       "name": "Charitra Path",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+       ]
+      },
+      {
+       "slug": "english",
+       "name": "English",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ]
+      },
+      {
+       "slug": "general-mathematics",
+       "name": "General Mathematics",
+       "chapters": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+       ]
+      },
+      {
+       "slug": "general-science",
+       "name": "General Science",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+       ]
+      },
+      {
+       "slug": "hindi",
+       "name": "Hindi",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+       ]
+      },
+      {
+       "slug": "history-of-assam",
+       "name": "History of Assam",
+       "chapters": [
+        1,
+        2,
+        3,
+        4
+       ]
+      },
+      {
+       "slug": "ict",
+       "name": "ICT",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+       ]
+      },
+      {
+       "slug": "social-science",
+       "name": "Social Science",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+       ]
+      }
+     ]
+    },
+    {
+     "class": 8,
+     "subjects": [
+      {
+       "slug": "assam-geography",
+       "name": "Assam Geography",
+       "chapters": [
+        1,
+        2,
+        3,
+        4
+       ]
+      },
+      {
+       "slug": "assam-history",
+       "name": "Assam History",
+       "chapters": [
+        1,
+        2,
+        3,
+        4
+       ]
+      },
+      {
+       "slug": "assamese",
+       "name": "Assamese",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+       ]
+      },
+      {
+       "slug": "english",
+       "name": "English",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ]
+      },
+      {
+       "slug": "general-mathematics",
+       "name": "General Mathematics",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+       ]
+      },
+      {
+       "slug": "general-science",
+       "name": "General Science",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+       ]
+      },
+      {
+       "slug": "hindi",
+       "name": "Hindi",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+       ]
+      },
+      {
+       "slug": "ict",
+       "name": "ICT",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+       ]
+      },
+      {
+       "slug": "social-science",
+       "name": "Social Science",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+       ]
+      }
+     ]
+    },
+    {
+     "class": 9,
+     "subjects": [
+      {
+       "slug": "advanced-mathematics",
+       "name": "Advanced Mathematics",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ]
+      },
+      {
+       "slug": "arabic",
+       "name": "Arabic",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+       ]
+      },
+      {
+       "slug": "artificial-intelligence-and-robotics",
+       "name": "Artificial Intelligence and Robotics",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+       ]
+      },
+      {
+       "slug": "assamese",
+       "name": "Assamese",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+       ]
+      },
+      {
+       "slug": "assamese-elective",
+       "name": "Assamese Elective",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+       ]
+      },
+      {
+       "slug": "computer-science",
+       "name": "Computer Science",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+       ]
+      },
+      {
+       "slug": "dance",
+       "name": "Dance",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+       ]
+      },
+      {
+       "slug": "english",
+       "name": "English",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33
+       ]
+      },
+      {
+       "slug": "fine-art",
+       "name": "Fine Art",
+       "chapters": [
+        1,
+        2,
+        3
+       ]
+      },
+      {
+       "slug": "garment-designing",
+       "name": "Garment Designing",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+       ]
+      },
+      {
+       "slug": "general-science",
+       "name": "General Science",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+       ]
+      },
+      {
+       "slug": "geography",
+       "name": "Geography",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ]
+      },
+      {
+       "slug": "hindi",
+       "name": "Hindi",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+       ]
+      },
+      {
+       "slug": "history",
+       "name": "History",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+       ]
+      },
+      {
+       "slug": "home-science",
+       "name": "Home Science",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      },
+      {
+       "slug": "mathematics",
+       "name": "Mathematics",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+       ]
+      },
+      {
+       "slug": "nepali",
+       "name": "Nepali",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+       ]
+      },
+      {
+       "slug": "persian",
+       "name": "Persian",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+       ]
+      },
+      {
+       "slug": "sanskrit",
+       "name": "Sanskrit",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+       ]
+      },
+      {
+       "slug": "santhali",
+       "name": "Santhali",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+       ]
+      },
+      {
+       "slug": "social-science",
+       "name": "Social Science",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+       ]
+      },
+      {
+       "slug": "weaving",
+       "name": "Weaving",
+       "chapters": [
+        1,
+        2,
+        3,
+        4
+       ]
+      },
+      {
+       "slug": "wood-craft",
+       "name": "Wood Craft",
+       "chapters": [
+        1,
+        2,
+        3,
+        4
+       ]
+      },
+      {
+       "slug": "yoga-and-physical-education",
+       "name": "Yoga and Physical Education",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "class": 10,
+     "subjects": [
+      {
+       "slug": "arabic",
+       "name": "Arabic",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+       ]
+      },
+      {
+       "slug": "assamese",
+       "name": "Assamese",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+       ]
+      },
+      {
+       "slug": "assamese-elective",
+       "name": "Assamese Elective",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+       ]
+      },
+      {
+       "slug": "commerce",
+       "name": "Commerce",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+       ]
+      },
+      {
+       "slug": "computer-science",
+       "name": "Computer Science",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+       ]
+      },
+      {
+       "slug": "dance",
+       "name": "Dance",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+       ]
+      },
+      {
+       "slug": "english",
+       "name": "English",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+       ]
+      },
+      {
+       "slug": "fine-art",
+       "name": "Fine Art",
+       "chapters": [
+        1,
+        2,
+        3,
+        4
+       ]
+      },
+      {
+       "slug": "garment-designing",
+       "name": "Garment Designing",
+       "chapters": [
+        1,
+        2,
+        3,
+        4
+       ]
+      },
+      {
+       "slug": "general-mathematics",
+       "name": "General Mathematics",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+       ]
+      },
+      {
+       "slug": "general-science",
+       "name": "General Science",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+       ]
+      },
+      {
+       "slug": "geography",
+       "name": "Geography",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+       ]
+      },
+      {
+       "slug": "hindi",
+       "name": "Hindi",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+       ]
+      },
+      {
+       "slug": "history",
+       "name": "History",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ]
+      },
+      {
+       "slug": "home-science",
+       "name": "Home Science",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      },
+      {
+       "slug": "music",
+       "name": "Music",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+       ]
+      },
+      {
+       "slug": "nepali",
+       "name": "Nepali",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+       ]
+      },
+      {
+       "slug": "persian",
+       "name": "Persian",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+       ]
+      },
+      {
+       "slug": "santhali",
+       "name": "Santhali",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+       ]
+      },
+      {
+       "slug": "social-science",
+       "name": "Social Science",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+       ]
+      },
+      {
+       "slug": "weaving",
+       "name": "Weaving",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      },
+      {
+       "slug": "wood-craft",
+       "name": "Wood Craft",
+       "chapters": [
+        1,
+        2,
+        3,
+        4
+       ]
+      },
+      {
+       "slug": "yoga-and-physical-education",
+       "name": "Yoga and Physical Education",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "class": 11,
+     "subjects": [
+      {
+       "slug": "accountancy",
+       "name": "Accountancy",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+       ]
+      },
+      {
+       "slug": "advance-assamese",
+       "name": "Advanced Assamese",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+       ]
+      },
+      {
+       "slug": "advance-hindi",
+       "name": "Advanced Hindi",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+       ]
+      },
+      {
+       "slug": "alternative-english",
+       "name": "Alternative English",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+       ]
+      },
+      {
+       "slug": "anthropology",
+       "name": "Anthropology",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+       ]
+      },
+      {
+       "slug": "assamese",
+       "name": "Assamese",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+       ]
+      },
+      {
+       "slug": "bihu",
+       "name": "Bihu",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+       ]
+      },
+      {
+       "slug": "biology",
+       "name": "Biology",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+       ]
+      },
+      {
+       "slug": "bodo",
+       "name": "Bodo",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+       ]
+      },
+      {
+       "slug": "business-studies",
+       "name": "Business Studies",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+       ]
+      },
+      {
+       "slug": "chemistry",
+       "name": "Chemistry",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+       ]
+      },
+      {
+       "slug": "computer-science-and-application",
+       "name": "Computer Science and Application",
+       "chapters": [
+        1,
+        2,
+        3,
+        4
+       ]
+      },
+      {
+       "slug": "costing-and-taxation",
+       "name": "Costing and Taxation",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+       ]
+      },
+      {
+       "slug": "economics",
+       "name": "Economics",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+       ]
+      },
+      {
+       "slug": "education",
+       "name": "Education",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+       ]
+      },
+      {
+       "slug": "english",
+       "name": "English",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+       ]
+      },
+      {
+       "slug": "environmental-education",
+       "name": "Environmental Education",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ]
+      },
+      {
+       "slug": "finance",
+       "name": "Finance",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+       ]
+      },
+      {
+       "slug": "financial-literacy",
+       "name": "Financial Literacy",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+       ]
+      },
+      {
+       "slug": "fine-arts",
+       "name": "Fine Arts",
+       "chapters": [
+        1,
+        2,
+        3
+       ]
+      },
+      {
+       "slug": "garo",
+       "name": "Garo",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+       ]
+      },
+      {
+       "slug": "geography",
+       "name": "Geography",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+       ]
+      },
+      {
+       "slug": "hindi",
+       "name": "Hindi",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+       ]
+      },
+      {
+       "slug": "history",
+       "name": "History",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+       ]
+      },
+      {
+       "slug": "insurance",
+       "name": "Insurance",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+       ]
+      },
+      {
+       "slug": "khasi",
+       "name": "Khasi",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+       ]
+      },
+      {
+       "slug": "logic-and-philosophy",
+       "name": "Logic and Philosophy",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ]
+      },
+      {
+       "slug": "mathematics",
+       "name": "Mathematics",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+       ]
+      },
+      {
+       "slug": "music",
+       "name": "Music",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43
+       ]
+      },
+      {
+       "slug": "physics",
+       "name": "Physics",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+       ]
+      },
+      {
+       "slug": "political-science",
+       "name": "Political Science",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+       ]
+      },
+      {
+       "slug": "sales-management",
+       "name": "Sales Management",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ]
+      },
+      {
+       "slug": "sattriya-dance",
+       "name": "Sattriya Dance",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      },
+      {
+       "slug": "sociology",
+       "name": "Sociology",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+       ]
+      },
+      {
+       "slug": "swadesh-adhyayan",
+       "name": "Swadesh Adhyayan",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ]
+      }
+     ]
+    },
+    {
+     "class": 12,
+     "subjects": [
+      {
+       "slug": "accountancy",
+       "name": "Accountancy",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+       ]
+      },
+      {
+       "slug": "advance-assamese",
+       "name": "Advanced Assamese",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+       ]
+      },
+      {
+       "slug": "anthropology",
+       "name": "Anthropology",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+       ]
+      },
+      {
+       "slug": "assamese",
+       "name": "Assamese",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+       ]
+      },
+      {
+       "slug": "bihu",
+       "name": "Bihu",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      },
+      {
+       "slug": "biology",
+       "name": "Biology",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+       ]
+      },
+      {
+       "slug": "business-studies",
+       "name": "Business Studies",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+       ]
+      },
+      {
+       "slug": "chemistry",
+       "name": "Chemistry",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+       ]
+      },
+      {
+       "slug": "computer-science",
+       "name": "Computer Science",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      },
+      {
+       "slug": "economics",
+       "name": "Economics",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+       ]
+      },
+      {
+       "slug": "education",
+       "name": "Education",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+       ]
+      },
+      {
+       "slug": "english",
+       "name": "English",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+       ]
+      },
+      {
+       "slug": "finance",
+       "name": "Finance",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+       ]
+      },
+      {
+       "slug": "geography",
+       "name": "Geography",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+       ]
+      },
+      {
+       "slug": "hindi",
+       "name": "Hindi",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+       ]
+      },
+      {
+       "slug": "history",
+       "name": "History",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+       ]
+      },
+      {
+       "slug": "logic-and-philosophy",
+       "name": "Logic and Philosophy",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ]
+      },
+      {
+       "slug": "mathematics",
+       "name": "Mathematics",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+       ]
+      },
+      {
+       "slug": "physics",
+       "name": "Physics",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+       ]
+      },
+      {
+       "slug": "political-science",
+       "name": "Political Science",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+       ]
+      },
+      {
+       "slug": "sociology",
+       "name": "Sociology",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+       ]
+      },
+      {
+       "slug": "swadesh-adhyayan",
+       "name": "Swadesh Adhyayan",
+       "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "english-medium",
+   "name": "English Medium",
+   "available": false,
+   "classes": []
+  }
+ ],
+ "total_chapters": 2169,
+ "pages": {
+  "home": "https://myclasscourse.in/",
+  "notes": "https://myclasscourse.in/notes",
+  "videos": "https://myclasscourse.in/videos",
+  "news": "https://myclasscourse.in/news",
+  "blog": "https://myclasscourse.in/blog",
+  "faq": "https://myclasscourse.in/faq",
+  "login": "https://myclasscourse.in/login"
+ }
+}
